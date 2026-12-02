@@ -1,0 +1,5 @@
+REF-01 | A refundable ticket can be cancelled up to 60 minutes before departure. The refund goes to the original payment method.
+REF-02 | When the operator cancels a train, passengers can request a full refund through the booking portal.
+REF-03 | Promotional tickets are nonrefundable unless the operator cancels the service.
+REF-04 | Approved card refunds typically appear within five business days.
+EXC-01 | A passenger can exchange a flexible fare once before departure. Any fare difference is payable.
